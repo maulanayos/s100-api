@@ -7,7 +7,7 @@ from pathlib import Path
 import json
 from typing import Optional
 
-from converters.netcdf_to_s100 import NetCDFToS100Converter
+from converters.netcdf_to_s100 import NetCDFToS111Converter
 from models.s100_metadata import S100Metadata
 from utils.file_handler import FileHandler
 
@@ -17,8 +17,8 @@ app = FastAPI(
     version="0.1.0"
 )
 
-# Initialize converter
-converter = NetCDFToS100Converter()
+# Initialize S111 converter
+converter = NetCDFToS111Converter()
 file_handler = FileHandler()
 
 
